@@ -22,13 +22,13 @@ Welcome to the MagicalTypika wiki!
 ### Game Design
 
 #### Objective
-The goal of the game is to consistently improve your mobile words per minute by typing words that fall from the top of the screen, with different words having different effects on the enemies. You play as an atypical Magical Girl with a keyboard staff that flings your typed words at the enemies on the other side of the screen.
+The goal of the game is to consistently improve your mobile words per minute by typing words that fall from the top of the screen, with different words having different effects on the enemies. You play as an atypical Magical Girl with a keyboard staff that flings your typed words at the enemies on the other side of the screen. This is a short single player game.
 
 #### Gameplay Mechanics
-Start typing any word that falls from the top of the screen. When the word is correctly and completely typed, fling that word at an enemy to inflict damage.
+Start typing any word that falls from the top of the screen. When the word is correctly and completely typed, fling that word at an enemy to inflict damage.  Typing battles are in real time, so enemies will attack at varying time intervals as you type your words.  Choose colored power-up words wisely to recover HP, defend, or attack with special moves. 
 
 #### Level Design
-Half the screen is devoted to bringing up the keyboard, the top half of the screen is the actual gameplay.  A campaign consists of 2 small enemy stages and 1 boss stage at the end.  Words rain down in differing colors denoting how aggressive/defensive/buffing their effects are when typed/used.
+Half the screen is devoted to bringing up the keyboard, the top half of the screen is the actual gameplay.  A campaign consists of 2 small enemy stages and 1 boss stage at the end.  Power-up words rain down in differing colors denoting how aggressive/defensive/buffing their effects are when typed/used.  Difficulty will go up with each battle, meaning that enemies attack more and length of words will increase, requiring the user to become adept at typing battle mechanics. 
 
 [Back to top ^](#)
 
@@ -41,11 +41,11 @@ Half the screen is devoted to bringing up the keyboard, the top half of the scre
 * Credits
 * Quick Tutorial Screen (tap to continue)
 * Battle 1
-* Battle 2
-* Boss Battle 
+* Battle 2 (after MVP)
+* Boss Battle (after MVP)
 * Victory Screen
 * Game Over screen
-* Pause Screen
+* Pause Screen (after MVP)
 
 #### Controls/Input
 * Typing on the keyboard, with autocorrect

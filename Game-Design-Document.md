@@ -27,6 +27,9 @@ The goal of the game is to consistently improve your mobile words per minute by 
 #### Gameplay Mechanics
 Start typing any word that falls from the top of the screen. When the word is correctly and completely typed, fling that word at an enemy to inflict damage.  Typing battles are in real time, so enemies will attack at varying time intervals as you type your words.  Choose colored power-up words wisely to recover HP, defend, or attack with special moves. 
 
+Detailed MDA document here:
+https://docs.google.com/document/d/1P-ECN1gXYPpwmBlUW2o8nXchfHgZFYBsdqEHtv9R6lc/edit?usp=sharing
+
 #### Level Design
 Half the screen is devoted to bringing up the keyboard, the top half of the screen is the actual gameplay.  A campaign consists of 2 small enemy stages and 1 boss stage at the end.  Power-up words rain down in differing colors denoting how aggressive/defensive/buffing their effects are when typed/used.  Difficulty will go up with each battle, meaning that enemies attack more and length of words will increase, requiring the user to become adept at typing battle mechanics. 
 
@@ -53,9 +56,10 @@ Half the screen is devoted to bringing up the keyboard, the top half of the scre
 
 #### Classes/SKS
 * Classes
-  * TBD
+  * Words
+  * Enemy
 * SKS
-  * TBD
+  * Enemy
 
 [Back to top ^](#)
 
@@ -66,7 +70,11 @@ Half the screen is devoted to bringing up the keyboard, the top half of the scre
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* complete Game Design Document, with MDA document
+* plan out level design
+* plan out sprite sheets needed
+* set up screen management
+* use temp sprite
 
 #### Week 2
 _finishing a playable build_
